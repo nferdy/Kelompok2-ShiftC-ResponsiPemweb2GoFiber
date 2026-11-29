@@ -12,9 +12,9 @@ Aplikasi web full-stack untuk manajemen inventaris dan transaksi peminjaman alat
 
 | Nama | NIM | Job Desk | Endpoint atau Halaman yang Dikerjakan |
 | :--- | :--- | :--- | :--- |
-| `<Nama Anggota 1>` | `<NIM Anggota 1>` | Backend 1: Setup proyek, Koneksi DB & AutoMigrate, Auth JWT & Bcrypt, Middleware RBAC, Global Error Handler, Validator, & CRUD Kategori | `/api/auth/*`, `/api/kategori/*`, `cmd/api`, `internal/config`, `internal/model`, `internal/validasi`, `internal/auth`, `internal/middleware` |
-| `<Nama Anggota 2>` | `<NIM Anggota 2>` | Backend 2: CRUD Alat (Preload, Search, Filter, Pagination), CRUD Peminjaman (Preload & Manajemen Stok), & Integrasi Router | `/api/alat/*`, `/api/peminjaman/*`, `internal/router` |
-| `<Nama Anggota 3>` | `<NIM Anggota 3>` | Frontend 1: Setup React Vite, Axios Interceptor (Bearer & auto-redirect 401), Proteksi Rute, Navbar dinamis, Login & Register | `/login`, `/register`, `src/api/klien.js`, `src/komponen/*`, `src/App.jsx` |
+| Dedi Kurniawan | H1H024022 | Backend 1: Setup proyek, Koneksi DB & AutoMigrate, Auth JWT & Bcrypt, Middleware RBAC, Global Error Handler, Validator, & CRUD Kategori | `/api/auth/*`, `/api/kategori/*`, `cmd/api`, `internal/config`, `internal/model`, `internal/validasi`, `internal/auth`, `internal/middleware` |
+| Pandu Adi Utama | H1H024032 | Backend 2: CRUD Alat (Preload, Search, Filter, Pagination), CRUD Peminjaman (Preload & Manajemen Stok), & Integrasi Router | `/api/alat/*`, `/api/peminjaman/*`, `internal/router` |
+| Wisnu Satya Herlambang | H1H024033 | Frontend 1: Setup React Vite, Axios Interceptor (Bearer & auto-redirect 401), Proteksi Rute, Navbar dinamis, Login & Register | `/login`, `/register`, `src/api/klien.js`, `src/komponen/*`, `src/App.jsx` |
 | Yogi Ferdiansyah Amta Miluloh | H1H024027 | Frontend 2: Halaman pengelolaan 3 CRUD lengkap (Kategori, Alat + search/filter/pagination, & Peminjaman + status pengembalian) | `/kategori`, `/alat`, `/peminjaman`, `src/index.css` |
 
 ## Teknologi yang Digunakan
