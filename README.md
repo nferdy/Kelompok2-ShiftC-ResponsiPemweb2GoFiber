@@ -18,8 +18,8 @@
 |---|---|---|---|---|---|---|
 | 1 | Dedi Kurniawan | H1H024022 | [Isi Shift Awal] | Shift C | **Backend 1:** Setup proyek, Koneksi DB & AutoMigrate, Auth JWT & Bcrypt, Middleware RBAC, Global Error Handler, Validator, & CRUD Kategori (`/api/auth/*`, `/api/kategori/*`) | [YouTube](https://youtu.be/...) |
 | 2 | Pandu Adi Utama | H1H024032 | Shift A | Shift C | **Backend 2:** CRUD Alat (Preload, Search, Filter, Pagination), CRUD Peminjaman (Preload & Manajemen Stok Transaksional), & Integrasi Router (`/api/alat/*`, `/api/peminjaman/*`, `internal/router`) | [YouTube](https://youtu.be/...) |
-| 3 | Wisnu Satya Herlambang | H1H024033 | [Isi Shift Awal] | Shift C | **Frontend 1:** Setup React Vite, Axios Interceptor (Bearer & auto-redirect 401), Proteksi Rute, Navbar dinamis, Halaman Login & Register (`/login`, `/register`) | [YouTube](https://youtu.be/...) |
-| 4 | Yogi Ferdiansyah Amta Miluloh | H1H024027 | Shift C | Shift C | **Frontend 2:** Halaman pengelolaan 3 CRUD lengkap (Kategori, Alat + search/filter/pagination, & Peminjaman + status pengembalian) (`/kategori`, `/alat`, `/peminjaman`) | [YouTube] https://youtu.be/wz-wehMEZLI?si=jaz-8f8ep8jyoMsK |
+| 3 | Wisnu Satya Herlambang | H1H024033 | [Isi Shift Awal] | Shift C | **Frontend 1:** Setup React Vite, Axios Interceptor (Bearer & auto-redirect 401), Proteksi Rute, Navbar dinamis, Halaman Login & Register (`/login`, `/register`) | https://youtu.be/OO_CWqfRXWE?si=aToqY5FRlUaqf7Zc |
+| 4 | Yogi Ferdiansyah Amta Miluloh | H1H024027 | Shift C | Shift C | **Frontend 2:** Halaman pengelolaan 3 CRUD lengkap (Kategori, Alat + search/filter/pagination, & Peminjaman + status pengembalian) (`/kategori`, `/alat`, `/peminjaman`) | https://youtu.be/wz-wehMEZLI?si=jaz-8f8ep8jyoMsK |
 
 ---
 
