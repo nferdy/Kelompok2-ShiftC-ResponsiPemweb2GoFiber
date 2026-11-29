@@ -7,8 +7,8 @@
 - **Nomor Kelompok:** Kelompok C2
 - **Shift Praktikum:** Shift C
 - **Repository GitHub:** https://github.com/nferdy/Kelompok2-ShiftC-ResponsiPemweb2GoFiber
-- **URL Frontend (Produksi):** `https://cc2.athafa.cloud`
-- **URL Backend API (Produksi):** `https://cc2.athafa.cloud/api`
+- **URL Frontend (Produksi):** https://cc2.athafa.cloud
+- **URL Backend API (Produksi):** https://cc2.athafa.cloud/api
 
 ---
 
